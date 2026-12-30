@@ -1,5 +1,19 @@
 # AI Industrial Equipment Health Monitoring & Predictive Maintenance
 
+[**View the monitoring project ↗**](https://balu2004naidu-hue007.github.io/#industrial) · [Engineering portfolio](https://balu2004naidu-hue007.github.io/)
+
+Start with the synthetic training workflow, run a synthetic machine cycle and compare the dashboard readings with the anomaly scores. Synthetic data can exercise the software without establishing field accuracy.
+
+[Windows setup](#quick-start-windows-powershell) · [Tests](#tests) · [CI runs](https://github.com/balu2004naidu-hue007/AI-Industrial-Equipment-Health-Monitoring/actions)
+
+```mermaid
+flowchart TD
+ A[Simulator] --> C[Reading log]
+ B[Optional serial device] --> C
+ C --> D[Anomaly screening]
+ D --> E[Dashboard]
+```
+
 **A laptop-runnable, AI-assisted industrial equipment monitoring prototype with a live browser dashboard, synthetic machine simulator, optional Arduino/serial ingestion, fault-pattern screening, and reproducible model training.**
 
 > **Project scope:** This repository is an academic software prototype. The training-data generator and laptop simulator create synthetic examples; the generated training CSV is created locally and is not committed. No real plant dataset, verified sensor calibration, Arduino sketch, pin map, or physical machine test was included in the supplied project archive. The models and risk scores must not be presented as proven industrial failure predictions or used as a safety/protection system.
